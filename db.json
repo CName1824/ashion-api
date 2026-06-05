@@ -341,6 +341,59 @@
       ]
     },
     {
+      "id": "10",
+      "categoryId": 1,
+      "name": "Buttons tweed blazer",
+      "price": 75,
+      "oldPrice": null,
+      "rating": 0,
+      "createdAt": "2026-05-25T08:00:00Z",
+      "images": [
+        {
+          "big": "./uploads/product/product-1.jpg",
+          "thumb": "./uploads/product/details/thumb-1.jpg"
+        },
+        {
+          "big": "./uploads/product/product-1.jpg",
+          "thumb": "./uploads/product/details/thumb-2.jpg"
+        },
+        {
+          "big": "./uploads/product/product-1.jpg",
+          "thumb": "./uploads/product/details/thumb-3.jpg"
+        },
+        {
+          "big": "./uploads/product/product-1.jpg",
+          "thumb": "./uploads/product/details/thumb-4.jpg"
+        }
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "size": "xs",
+          "color": "red",
+          "stock": 3
+        },
+        {
+          "id": "v2",
+          "size": "s",
+          "color": "red",
+          "stock": 5
+        },
+        {
+          "id": "v3",
+          "size": "m",
+          "color": "red",
+          "stock": 2
+        },
+        {
+          "id": "v4",
+          "size": "m",
+          "color": "black",
+          "stock": 3
+        }
+      ]
+    },
+    {
       "id": "2",
       "categoryId": 2,
       "name": "Flowy striped skirt",
