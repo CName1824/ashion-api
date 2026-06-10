@@ -291,59 +291,7 @@
       "id": "1",
       "categoryId": 1,
       "name": "Buttons tweed blazer",
-      "price": 75,
-      "oldPrice": null,
-      "rating": 0,
-      "createdAt": "2026-05-25T08:00:00Z",
-      "images": [
-        {
-          "big": "./uploads/product/product-1.jpg",
-          "thumb": "./uploads/product/details/thumb-1.jpg"
-        },
-        {
-          "big": "./uploads/product/product-1.jpg",
-          "thumb": "./uploads/product/details/thumb-2.jpg"
-        },
-        {
-          "big": "./uploads/product/product-1.jpg",
-          "thumb": "./uploads/product/details/thumb-3.jpg"
-        },
-        {
-          "big": "./uploads/product/product-1.jpg",
-          "thumb": "./uploads/product/details/thumb-4.jpg"
-        }
-      ],
-      "variants": [
-        {
-          "id": "v1",
-          "size": "xs",
-          "color": "red",
-          "stock": 3
-        },
-        {
-          "id": "v2",
-          "size": "s",
-          "color": "red",
-          "stock": 5
-        },
-        {
-          "id": "v3",
-          "size": "m",
-          "color": "red",
-          "stock": 2
-        },
-        {
-          "id": "v4",
-          "size": "m",
-          "color": "black",
-          "stock": 3
-        }
-      ]
-    },
-    {
-      "id": "10",
-      "categoryId": 1,
-      "name": "Buttons tweed blazer",
+      "description": "Nemo enim ipsam voluptatem quia aspernatur aut odit aut loret fugit, sed quia consequuntur magni lores eos qui ratione voluptatem sequi nesciunt.",
       "price": 75,
       "oldPrice": null,
       "rating": 0,
@@ -397,6 +345,7 @@
       "id": "2",
       "categoryId": 2,
       "name": "Flowy striped skirt",
+      "description": "Nemo enim ipsam voluptatem quia aspernatur aut odit aut loret fugit, sed quia consequuntur magni lores eos qui ratione voluptatem sequi nesciunt.",
       "price": 75,
       "oldPrice": null,
       "rating": 5,
@@ -443,6 +392,12 @@
           "size": "m",
           "color": "black",
           "stock": 3
+        },
+        {
+          "id": "v5",
+          "size": "m",
+          "color": "grey",
+          "stock": 3
         }
       ]
     },
@@ -450,6 +405,7 @@
       "id": "3",
       "categoryId": 1,
       "name": "Cotton T-Shirt",
+      "description": "Nemo enim ipsam voluptatem quia aspernatur aut odit aut loret fugit, sed quia consequuntur magni lores eos qui ratione voluptatem sequi nesciunt.",
       "price": 75,
       "oldPrice": null,
       "rating": 4,
@@ -503,6 +459,7 @@
       "id": "4",
       "categoryId": 2,
       "name": "Slim striped pocket shirt",
+      "description": "Nemo enim ipsam voluptatem quia aspernatur aut odit aut loret fugit, sed quia consequuntur magni lores eos qui ratione voluptatem sequi nesciunt.",
       "price": 45,
       "oldPrice": null,
       "rating": 4,
@@ -556,6 +513,7 @@
       "id": "5",
       "categoryId": 5,
       "name": "Fit micro corduroy shirt",
+      "description": "Nemo enim ipsam voluptatem quia aspernatur aut odit aut loret fugit, sed quia consequuntur magni lores eos qui ratione voluptatem sequi nesciunt.",
       "price": 45,
       "oldPrice": null,
       "rating": 4,
@@ -609,6 +567,7 @@
       "id": "6",
       "categoryId": 1,
       "name": "Tropical Kimono",
+      "description": "Nemo enim ipsam voluptatem quia aspernatur aut odit aut loret fugit, sed quia consequuntur magni lores eos qui ratione voluptatem sequi nesciunt.",
       "price": 75,
       "oldPrice": 83,
       "rating": 5,
@@ -662,6 +621,7 @@
       "id": "7",
       "categoryId": 1,
       "name": "Contrasting sunglasses",
+      "description": "Nemo enim ipsam voluptatem quia aspernatur aut odit aut loret fugit, sed quia consequuntur magni lores eos qui ratione voluptatem sequi nesciunt.",
       "price": 80,
       "oldPrice": null,
       "rating": 3,
@@ -715,6 +675,7 @@
       "id": "8",
       "categoryId": 5,
       "name": "Water resistant backpack",
+      "description": "Nemo enim ipsam voluptatem quia aspernatur aut odit aut loret fugit, sed quia consequuntur magni lores eos qui ratione voluptatem sequi nesciunt.",
       "price": 75,
       "oldPrice": 83,
       "rating": 5,
@@ -768,6 +729,7 @@
       "id": "9",
       "categoryId": 2,
       "name": "Flowy striped skirt 2",
+      "description": "Nemo enim ipsam voluptatem quia aspernatur aut odit aut loret fugit, sed quia consequuntur magni lores eos qui ratione voluptatem sequi nesciunt.",
       "price": 75,
       "oldPrice": null,
       "rating": 5,
@@ -821,28 +783,29 @@
       "id": "-OZz-CZOmJA",
       "categoryId": 1,
       "name": "Essential structured blazer",
+      "description": "Nemo enim ipsam voluptatem quia aspernatur aut odit aut loret fugit, sed quia consequuntur magni lores eos qui ratione voluptatem sequi nesciunt.",
       "price": 75,
       "oldPrice": null,
       "rating": 0,
       "createdAt": "2026-05-25T08:00:00Z",
-     "images": [
-      {
-        "big": "./uploads/product/details/product-1.jpg",
-        "thumb": "./uploads/product/details/thumb-1.jpg"
-      },
-      {
-        "big": "./uploads/product/details/product-2.jpg",
-        "thumb": "./uploads/product/details/thumb-2.jpg"
-      },
-      {
-        "big": "./uploads/product/details/product-3.jpg",
-        "thumb": "./uploads/product/details/thumb-3.jpg"
-      },
-      {
-        "big": "./uploads/product/details/product-4.jpg",
-        "thumb": "./uploads/product/details/thumb-4.jpg"
-      }
-    ],
+      "images": [
+        {
+          "big": "./uploads/product/details/product-1.jpg",
+          "thumb": "./uploads/product/details/thumb-1.jpg"
+        },
+        {
+          "big": "./uploads/product/details/product-2.jpg",
+          "thumb": "./uploads/product/details/thumb-2.jpg"
+        },
+        {
+          "big": "./uploads/product/details/product-3.jpg",
+          "thumb": "./uploads/product/details/thumb-3.jpg"
+        },
+        {
+          "big": "./uploads/product/details/product-4.jpg",
+          "thumb": "./uploads/product/details/thumb-4.jpg"
+        }
+      ],
       "variants": [
         {
           "id": "v1",
